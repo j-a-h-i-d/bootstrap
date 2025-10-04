@@ -1,0 +1,84 @@
+body{
+  font-family: 'Poppins', sans-serif;
+}
+.bannar-container{
+  background-color: #cacaca;
+}
+.col-md-9{
+  background-color: #bdbdbd;
+}
+.navbar-container{
+  top: 0px;
+  background-color: #010813; 
+  position: sticky;
+  z-index: 1 ;
+  
+}
+.nav-link{
+  color: white;
+}
+.about-container{
+  background-color:#00bdbd ;
+  align-items: center;
+}
+.education-container{
+  background-color: #eeeeee;
+}
+.text-color{
+  color: #f8857f;
+}
+.circle{
+ background-color:#f8857f;
+ height:150px;
+ width: 150px;
+ border-radius:50%;
+ 
+}
+.project-container{
+ background-color:#2bb3dd; 
+}
+.portfolio-container{
+   background-color:#165d73;
+}
+.fore-containar{
+  background-color: #474d5d;
+}
+
+.form-control{
+  background-color: #5b5f73;
+}
+.py-3 {
+  background-color:#f8857f;
+
+}
+
+.py-3:hover {
+color: #100302!important;  ;
+}
+ 
+.footer-container{
+  background-color: #909898;
+  color: white;
+}
+.circle1{
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: inline-block;
+  background-color: white;
+  font-size: 40px;
+  text-align: center;
+
+}
+.circle1:hover{
+ background-color: #182020!important;  ;
+}
+
+
+
+
+
+
+
+
+
